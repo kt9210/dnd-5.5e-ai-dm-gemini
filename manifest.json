@@ -1,0 +1,81 @@
+{
+  "project": "D&D 5.5e Gemini Project",
+  "target_directory": "public/worlds/",
+  "assets": [
+    {
+      "filename": "feywild-prismeer.webp",
+      "world_name": "Feywild (Domains of Delight & Prismeer)",
+      "world_key": "feywild_prismeer",
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "filename": "chult.webp",
+      "world_name": "Chult (Peninsula of Chult)",
+      "world_key": "chult",
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "filename": "nine-hells-avernus.webp",
+      "world_name": "Nine Hells (Avernus & Baator)",
+      "world_key": "nine_hells_avernus",
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "filename": "astral-sea.webp",
+      "world_name": "Astral Sea (Color Pools & Githyanki)",
+      "world_key": "astral_sea",
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "filename": "waterdeep.webp",
+      "world_name": "Waterdeep (City of Splendors)",
+      "world_key": "waterdeep",
+      "size_px": [
+        1280,
+        720
+      ]
+    },
+    {
+      "filename": "icewind-dale.webp",
+      "world_name": "Icewind Dale (Ten-Towns)",
+      "world_key": "icewind_dale",
+      "size_px": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "remaining_preset_worlds_audit": {
+    "total_worlds": 35,
+    "custom_needed_now": 0,
+    "shared_existing_webp_aliases": [
+      "baldurs_gate -> forgotten-realms.webp",
+      "kara_tur -> forgotten-realms.webp",
+      "maztica -> forgotten-realms.webp",
+      "zakhara -> forgotten-realms.webp",
+      "eberron_khorvaire -> eberron.webp",
+      "athas_tyr -> dark-sun.webp",
+      "kobold_midgard -> drakkenheim.webp",
+      "ghostfire_sebary -> grim-hollow.webp",
+      "abyss_demonwebs -> ravenloft.webp",
+      "shadowfell -> ravenloft.webp",
+      "mechanus_limbo -> planescape.webp",
+      "council_of_wyrms -> planescape.webp",
+      "mystara -> greyhawk.webp",
+      "birthright -> dragonlance.webp",
+      "aetheris_spires -> aetheris-spires.webp"
+    ]
+  }
+}
